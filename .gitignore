@@ -12,3 +12,5 @@ Thumbs.db
 
 # Dados da demonstração (gerados ao rodar `npm run demo`)
 data-demo/
+public-demo/
+public-demo-test/
